@@ -1,0 +1,203 @@
+# 鐢勫瑳浼犲揩閫熻缁冮厤缃枃浠�
+# 閫傜敤浜庡皬鏁版嵁闆嗙殑蹇€熻缁冨拰娴嬭瘯
+# 鍩轰簬鍘熷閰嶇疆浼樺寲锛屽噺灏戣缁冩椂闂�
+
+# 璁粌鍙傛暟 - 閽堝灏忔暟鎹泦浼樺寲
+training:
+  output_dir: "../training/models/huanhuan_fast"  # 蹇€熻缁冩ā鍨嬭緭鍑虹洰褰�
+  num_train_epochs: 1                         # 杩涗竴姝ュ噺灏戣缁冭疆鏁�
+  per_device_train_batch_size: 1              # 鏈€灏廱atch size
+  per_device_eval_batch_size: 1
+  gradient_accumulation_steps: 2              # 鍑忓皯姊害绱Н姝ユ暟閫傚簲鏋佸皬鏁版嵁闆�
+  learning_rate: 1e-3                         # 鎻愰珮瀛︿範鐜囷紙鍘熸潵鏄�5e-4锛�
+  weight_decay: 0.01
+  warmup_ratio: 0.05                          # 杩涗竴姝ュ噺灏戦鐑瘮渚�
+  lr_scheduler_type: "cosine"
+  logging_steps: 10                           # 鏇撮绻佺殑鏃ュ織璁板綍
+  eval_steps: 50                              # 鏇撮绻佺殑璇勪及
+  save_steps: 100                             # 鏇撮绻佺殑淇濆瓨
+  evaluation_strategy: "steps"
+  save_strategy: "steps"
+  load_best_model_at_end: true
+  metric_for_best_model: "eval_loss"
+  greater_is_better: false
+  save_total_limit: 1                         # 鍙繚鐣欐渶杩�1涓鏌ョ偣
+  dataloader_num_workers: 0                   # 绂佺敤澶氱嚎绋嬫暟鎹姞杞�
+  remove_unused_columns: false
+  report_to: []
+  max_grad_norm: 1.0
+  fp16: false                                  # MPS涓嶆敮鎸乫p16锛岀鐢ㄥ崐绮惧害璁粌鍚敤fp16鑺傜渷鍐呭瓨
+  dataloader_pin_memory: false
+  gradient_checkpointing: true                # 鍚敤姊害妫€鏌ョ偣鑺傜渷鍐呭瓨
+
+# LoRA鍙傛暟 - 鏋佽嚧浼樺寲
+lora:
+  r: 2                                        # 鏈€灏弐ank
+  lora_alpha: 4
+  target_modules: ["q_proj"]                 # 鍙缁冧竴涓ā鍧�
+  lora_dropout: 0.1
+  bias: "none"
+  task_type: "CAUSAL_LM"
+  fan_in_fan_out: false
+
+# 鏁版嵁閰嶇疆
+data:
+  train_file: "../data/processed/train.jsonl"
+  validation_file: "../data/processed/validation.jsonl"
+  test_file: "../data/processed/test.jsonl"
+  max_seq_length: 128                         # 鏋佸皬搴忓垪闀垮害浠ヨ妭鐪佸唴瀛�
+  preprocessing_num_workers: 0                # 绂佺敤澶氱嚎绋嬮澶勭悊
+
+# 鐢熸垚鍙傛暟 - 蹇€熺敓鎴�
+generation:
+  max_new_tokens: 256                         # 鍑忓皯鐢熸垚闀垮害锛堝師鏉ユ槸512锛�
+  do_sample: true
+  temperature: 0.8                            # 绋嶅井闄嶄綆娓╁害
+  top_p: 0.9
+  top_k: 50
+  repetition_penalty: 1.1
+  pad_token_id: 50256
+  eos_token_id: 50256
+
+# 瑙掕壊璁惧畾
+character:
+  name: "鐢勫瑳"
+  description: "銆婄攧瀣涗紶銆嬩腑鐨勫コ涓昏锛岃仾鎱у杽鑹紝缁忓巻瀹环鏂椾簤鍚庢垚闀夸负鍧氬己鐨勫コ鎬�"
+  personality: ["鑱槑", "鍠勮壇", "鍧氬己", "浼橀泤", "鏈夋櫤鎱�"]
+  speaking_style: "娓╁〾鑰屼笉澶卞潥瀹氾紝鐢ㄨ瘝鍏搁泤锛屼綋鐜板彜浠ｅコ鎬х殑鏁欏吇鍜屾櫤鎱�"
+  background: "澶х悊瀵哄皯鍗跨攧杩滈亾涔嬪コ锛屽洜閫夌鍏ュ锛屽悗鎴愪负鐔硅吹濡�"
+
+# 绯荤粺閰嶇疆
+system:
+  device: "auto"                              # 浣跨敤MPS璁惧
+  seed: 42
+  use_fast_tokenizer: true
+  trust_remote_code: false
+
+# 鏃ュ織閰嶇疆
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: "./logs/huanhuan_fast_training.log"
+
+# 璇勪及閰嶇疆 - 绠€鍖栬瘎浼�
+evaluation:
+  eval_dataset_size: 100                      # 闄愬埗璇勪及鏁版嵁闆嗗ぇ灏�
+  eval_batch_size: 4
+  eval_accumulation_steps: 1
+  prediction_loss_only: false
+  eval_delay: 0
+  eval_steps: 50
+  include_inputs_for_metrics: false
+
+# 淇濆瓨閰嶇疆
+save:
+  save_safetensors: true
+  save_on_each_node: false
+  output_dir: "../training/models/huanhuan_fast"
+  hub_model_id: null
+  hub_strategy: "every_save"
+  hub_token: null
+  push_to_hub: false
+
+# 鐗规畩鍔熻兘
+special:
+  early_stopping_patience: 3                 # 鏃╁仠鑰愬績鍊�
+  early_stopping_threshold: 0.001
+  auto_find_batch_size: false
+  ddp_find_unused_parameters: false
+  ddp_bucket_cap_mb: 25
+  ddp_broadcast_buffers: false
+
+# 鏁版嵁澧炲己 - 绠€鍖�
+data_augmentation:
+  enabled: false                              # 绂佺敤鏁版嵁澧炲己浠ュ姞蹇缁�
+  techniques: []
+  augmentation_ratio: 0.0
+
+# 鍚庡鐞�
+post_processing:
+  remove_special_tokens: true
+  clean_up_tokenization_spaces: true
+  skip_special_tokens: true
+
+# 閮ㄧ讲閰嶇疆
+deployment:
+  model_name: "huanhuan_fast"
+  model_version: "v1.0"
+  api_port: 8000
+  max_concurrent_requests: 10
+  timeout: 30
+  enable_streaming: true
+
+# 蹇€熻缁冧笓鐢ㄩ厤缃�
+fast_training:
+  enabled: true
+  target_samples: 500                         # 鐩爣鏍锋湰鏁�
+  quick_eval: true                            # 蹇€熻瘎浼版ā寮�
+  reduced_logging: false                      # 淇濇寔璇︾粏鏃ュ織
+  skip_validation: false                      # 涓嶈烦杩囬獙璇�
+  memory_efficient: true                      # 鍐呭瓨楂樻晥妯″紡
+
+# 妯″瀷閰嶇疆
+model:
+  base_model: "Qwen/Qwen2.5-0.5B"             # 0.5B灏忓瀷妯″瀷
+  model_name_or_path: "Qwen/Qwen2.5-0.5B"
+  cache_dir: null
+  model_revision: "main"
+  use_auth_token: false
+  torch_dtype: "auto"                         # 鑷姩閫夋嫨鏁版嵁绫诲瀷
+  low_cpu_mem_usage: true                     # 浣嶤PU鍐呭瓨浣跨敤
+  device_map: "auto"                          # 鑷姩璁惧鏄犲皠
+
+# 鍒嗚瘝鍣ㄩ厤缃�
+tokenizer:
+  tokenizer_name_or_path: "Qwen/Qwen2.5-0.5B"
+  cache_dir: null
+  use_fast: true
+  revision: "main"
+  use_auth_token: false
+  padding_side: "left"
+  truncation_side: "left"
+  add_eos_token: true
+  add_bos_token: false
+
+# 浼樺寲鍣ㄩ厤缃�
+optimizer:
+  optimizer_type: "adamw_torch"               # 浣跨敤PyTorch鐨凙damW
+  adam_beta1: 0.9
+  adam_beta2: 0.999
+  adam_epsilon: 1e-8
+  max_grad_norm: 1.0
+
+# 璋冨害鍣ㄩ厤缃�
+scheduler:
+  lr_scheduler_type: "cosine"
+  warmup_ratio: 0.1
+  warmup_steps: 0
+  num_cycles: 0.5
+
+# 鍐呭瓨浼樺寲 - 鏋佽嚧鑺傜渷
+memory:
+  gradient_checkpointing: true
+  fp16: false
+  bf16: false
+  tf32: false
+  dataloader_pin_memory: false
+  dataloader_persistent_workers: false
+  max_memory_mb: 4096                         # 杩涗竴姝ラ檺鍒跺唴瀛樹娇鐢�
+
+# 璋冭瘯閰嶇疆
+debug:
+  debug_mode: false
+  log_level: "INFO"
+  profile_memory: false
+  profile_time: false
+  save_intermediate_results: false
+
+# 瀹為獙閰嶇疆
+experiment:
+  experiment_name: "huanhuan_fast_training"
+  run_name: "fast_run_001"
+  tags: ["fast", "subset", "test"]
+  notes: "蹇€熻缁冮厤缃紝浣跨敤鏁版嵁瀛愰泦杩涜蹇€熸祴璇曞拰楠岃瘉"

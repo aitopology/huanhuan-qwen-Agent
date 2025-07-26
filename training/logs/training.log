@@ -1,0 +1,194 @@
+2025-07-26 16:06:07.116 | INFO     | __main__:__init__:146 - HuanHuanTrainer 初始化完成，配置文件: ./huanhuan_config_fast.yaml
+2025-07-26 16:06:07.116 | ERROR    | __main__:load_config:167 - 配置文件加载失败: [Errno 2] No such file or directory: './huanhuan_config_fast.yaml'
+2025-07-26 16:06:07.117 | ERROR    | __main__:main:418 - 训练过程出错: [Errno 2] No such file or directory: './huanhuan_config_fast.yaml'
+2025-07-26 16:07:59.606 | INFO     | __main__:__init__:146 - HuanHuanTrainer 初始化完成，配置文件: ./huanhuan_config_fast.yaml
+2025-07-26 16:07:59.618 | INFO     | __main__:load_config:165 - 配置文件加载成功: ./huanhuan_config_fast.yaml
+2025-07-26 16:07:59.621 | INFO     | __main__:setup_device:185 - 使用CPU设备
+2025-07-26 16:07:59.623 | INFO     | __main__:load_model_and_tokenizer:196 - 加载分词器: Qwen/Qwen2.5-0.5B
+2025-07-26 16:08:00.176 | ERROR    | __main__:main:418 - 训练过程出错: We couldn't connect to 'https://huggingface.co' to load the files, and couldn't find them in the cached files.
+Check your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'.
+2025-07-26 16:13:17.976 | INFO     | __main__:__init__:146 - HuanHuanTrainer 初始化完成，配置文件: ./huanhuan_config_fast.yaml
+2025-07-26 16:13:17.988 | INFO     | __main__:load_config:165 - 配置文件加载成功: ./huanhuan_config_fast.yaml
+2025-07-26 16:13:17.988 | INFO     | __main__:setup_device:185 - 使用CPU设备
+2025-07-26 16:13:17.989 | INFO     | __main__:load_model_and_tokenizer:196 - 加载分词器: Qwen/Qwen2.5-0.5B
+2025-07-26 16:13:58.082 | ERROR    | __main__:main:418 - 训练过程出错: We couldn't connect to 'https://huggingface.co' to load the files, and couldn't find them in the cached files.
+Check your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'.
+2025-07-26 16:19:14.677 | INFO     | __main__:__init__:146 - HuanHuanTrainer 初始化完成，配置文件: ./huanhuan_config_fast.yaml
+2025-07-26 16:19:14.705 | INFO     | __main__:load_config:165 - 配置文件加载成功: ./huanhuan_config_fast.yaml
+2025-07-26 16:19:14.706 | INFO     | __main__:setup_device:185 - 使用CPU设备
+2025-07-26 16:19:14.707 | INFO     | __main__:load_model_and_tokenizer:196 - 加载分词器: Qwen/Qwen2.5-0.5B
+2025-07-26 16:19:35.413 | ERROR    | __main__:main:418 - 训练过程出错: We couldn't connect to 'https://huggingface.co' to load the files, and couldn't find them in the cached files.
+Check your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'.
+2025-07-26 16:22:59.408 | INFO     | __main__:__init__:146 - HuanHuanTrainer 初始化完成，配置文件: ./huanhuan_config_fast.yaml
+2025-07-26 16:22:59.418 | INFO     | __main__:load_config:165 - 配置文件加载成功: ./huanhuan_config_fast.yaml
+2025-07-26 16:22:59.419 | INFO     | __main__:setup_device:185 - 使用CPU设备
+2025-07-26 16:22:59.419 | INFO     | __main__:load_model_and_tokenizer:196 - 加载分词器: Qwen/Qwen2.5-0.5B
+2025-07-26 16:23:55.858 | INFO     | __main__:load_model_and_tokenizer:207 - 加载模型: Qwen/Qwen2.5-0.5B
+2025-07-26 16:37:53.980 | INFO     | __main__:load_model_and_tokenizer:217 - 模型已移动到设备: cpu
+2025-07-26 16:37:53.982 | INFO     | __main__:load_model_and_tokenizer:219 - 模型参数量: 494,032,768
+2025-07-26 16:37:53.982 | INFO     | __main__:setup_lora:230 - 配置LoRA参数
+2025-07-26 16:37:54.010 | INFO     | __main__:setup_lora:246 - 可训练参数: 86,016 (0.02%)
+2025-07-26 16:37:54.011 | INFO     | __main__:setup_lora:247 - 总参数量: 494,118,784
+2025-07-26 16:37:54.011 | INFO     | __main__:setup_training_arguments:311 - 使用CPU设备，配置2个数据加载器工作进程
+2025-07-26 16:37:54.018 | ERROR    | __main__:prepare_datasets:256 - 训练数据文件不存在: ../data/processed/train.jsonl
+2025-07-26 16:37:54.019 | INFO     | __main__:prepare_datasets:257 - 请先运行: python training/huanhuan_data_prepare.py
+2025-07-26 16:37:54.019 | ERROR    | __main__:main:418 - 训练过程出错: 训练数据文件不存在: ../data/processed/train.jsonl
+2025-07-26 16:40:45.621 | INFO     | __main__:__init__:146 - HuanHuanTrainer 初始化完成，配置文件: ./huanhuan_config_fast.yaml
+2025-07-26 16:40:45.631 | INFO     | __main__:load_config:165 - 配置文件加载成功: ./huanhuan_config_fast.yaml
+2025-07-26 16:40:45.631 | INFO     | __main__:setup_device:185 - 使用CPU设备
+2025-07-26 16:40:45.632 | INFO     | __main__:load_model_and_tokenizer:196 - 加载分词器: Qwen/Qwen2.5-0.5B
+2025-07-26 16:40:46.893 | INFO     | __main__:load_model_and_tokenizer:207 - 加载模型: Qwen/Qwen2.5-0.5B
+2025-07-26 16:40:49.069 | INFO     | __main__:load_model_and_tokenizer:217 - 模型已移动到设备: cpu
+2025-07-26 16:40:49.071 | INFO     | __main__:load_model_and_tokenizer:219 - 模型参数量: 494,032,768
+2025-07-26 16:40:49.071 | INFO     | __main__:setup_lora:230 - 配置LoRA参数
+2025-07-26 16:40:49.095 | INFO     | __main__:setup_lora:246 - 可训练参数: 86,016 (0.02%)
+2025-07-26 16:40:49.096 | INFO     | __main__:setup_lora:247 - 总参数量: 494,118,784
+2025-07-26 16:40:49.096 | INFO     | __main__:setup_training_arguments:311 - 使用CPU设备，配置2个数据加载器工作进程
+2025-07-26 16:40:49.104 | ERROR    | __main__:prepare_datasets:256 - 训练数据文件不存在: ../data/processed/train.jsonl
+2025-07-26 16:40:49.105 | INFO     | __main__:prepare_datasets:257 - 请先运行: python training/huanhuan_data_prepare.py
+2025-07-26 16:40:49.105 | ERROR    | __main__:main:418 - 训练过程出错: 训练数据文件不存在: ../data/processed/train.jsonl
+2025-07-26 16:42:02.880 | INFO     | __main__:__init__:146 - HuanHuanTrainer 初始化完成，配置文件: ./huanhuan_config_fast.yaml
+2025-07-26 16:42:02.891 | INFO     | __main__:load_config:165 - 配置文件加载成功: ./huanhuan_config_fast.yaml
+2025-07-26 16:42:02.891 | INFO     | __main__:setup_device:185 - 使用CPU设备
+2025-07-26 16:42:02.891 | INFO     | __main__:load_model_and_tokenizer:196 - 加载分词器: Qwen/Qwen2.5-0.5B
+2025-07-26 16:42:10.310 | INFO     | __main__:load_model_and_tokenizer:207 - 加载模型: Qwen/Qwen2.5-0.5B
+2025-07-26 16:42:18.685 | INFO     | __main__:load_model_and_tokenizer:217 - 模型已移动到设备: cpu
+2025-07-26 16:42:18.688 | INFO     | __main__:load_model_and_tokenizer:219 - 模型参数量: 494,032,768
+2025-07-26 16:42:18.689 | INFO     | __main__:setup_lora:230 - 配置LoRA参数
+2025-07-26 16:42:18.719 | INFO     | __main__:setup_lora:246 - 可训练参数: 86,016 (0.02%)
+2025-07-26 16:42:18.720 | INFO     | __main__:setup_lora:247 - 总参数量: 494,118,784
+2025-07-26 16:42:18.720 | INFO     | __main__:setup_training_arguments:311 - 使用CPU设备，配置2个数据加载器工作进程
+2025-07-26 16:42:18.729 | ERROR    | __main__:prepare_datasets:256 - 训练数据文件不存在: ../data/processed/train.jsonl
+2025-07-26 16:42:18.730 | INFO     | __main__:prepare_datasets:257 - 请先运行: python training/huanhuan_data_prepare.py
+2025-07-26 16:42:18.730 | ERROR    | __main__:main:418 - 训练过程出错: 训练数据文件不存在: ../data/processed/train.jsonl
+2025-07-26 16:42:42.101 | INFO     | __main__:__init__:146 - HuanHuanTrainer 初始化完成，配置文件: ./huanhuan_config_fast.yaml
+2025-07-26 16:42:42.111 | INFO     | __main__:load_config:165 - 配置文件加载成功: ./huanhuan_config_fast.yaml
+2025-07-26 16:42:42.112 | INFO     | __main__:setup_device:185 - 使用CPU设备
+2025-07-26 16:42:42.112 | INFO     | __main__:load_model_and_tokenizer:196 - 加载分词器: Qwen/Qwen2.5-0.5B
+2025-07-26 16:42:49.737 | INFO     | __main__:load_model_and_tokenizer:207 - 加载模型: Qwen/Qwen2.5-0.5B
+2025-07-26 16:43:11.175 | INFO     | __main__:load_model_and_tokenizer:217 - 模型已移动到设备: cpu
+2025-07-26 16:43:11.179 | INFO     | __main__:load_model_and_tokenizer:219 - 模型参数量: 494,032,768
+2025-07-26 16:43:11.180 | INFO     | __main__:setup_lora:230 - 配置LoRA参数
+2025-07-26 16:43:11.257 | INFO     | __main__:setup_lora:246 - 可训练参数: 86,016 (0.02%)
+2025-07-26 16:43:11.257 | INFO     | __main__:setup_lora:247 - 总参数量: 494,118,784
+2025-07-26 16:43:11.258 | INFO     | __main__:setup_training_arguments:311 - 使用CPU设备，配置2个数据加载器工作进程
+2025-07-26 16:43:11.274 | ERROR    | __main__:prepare_datasets:256 - 训练数据文件不存在: ../data/processed/train.jsonl
+2025-07-26 16:43:11.275 | INFO     | __main__:prepare_datasets:257 - 请先运行: python training/huanhuan_data_prepare.py
+2025-07-26 16:43:11.275 | ERROR    | __main__:main:418 - 训练过程出错: 训练数据文件不存在: ../data/processed/train.jsonl
+2025-07-26 16:44:54.971 | INFO     | __main__:__init__:146 - HuanHuanTrainer 初始化完成，配置文件: ./huanhuan_config_fast.yaml
+2025-07-26 16:44:54.980 | INFO     | __main__:load_config:165 - 配置文件加载成功: ./huanhuan_config_fast.yaml
+2025-07-26 16:44:54.980 | INFO     | __main__:setup_device:185 - 使用CPU设备
+2025-07-26 16:44:54.980 | INFO     | __main__:load_model_and_tokenizer:196 - 加载分词器: Qwen/Qwen2.5-0.5B
+2025-07-26 16:45:01.544 | INFO     | __main__:load_model_and_tokenizer:207 - 加载模型: Qwen/Qwen2.5-0.5B
+2025-07-26 16:45:04.164 | INFO     | __main__:load_model_and_tokenizer:217 - 模型已移动到设备: cpu
+2025-07-26 16:45:04.167 | INFO     | __main__:load_model_and_tokenizer:219 - 模型参数量: 494,032,768
+2025-07-26 16:45:04.167 | INFO     | __main__:setup_lora:230 - 配置LoRA参数
+2025-07-26 16:45:04.207 | INFO     | __main__:setup_lora:246 - 可训练参数: 86,016 (0.02%)
+2025-07-26 16:45:04.207 | INFO     | __main__:setup_lora:247 - 总参数量: 494,118,784
+2025-07-26 16:45:04.208 | INFO     | __main__:setup_training_arguments:311 - 使用CPU设备，配置2个数据加载器工作进程
+2025-07-26 16:45:04.220 | ERROR    | __main__:prepare_datasets:256 - 训练数据文件不存在: ../data/processed/train.jsonl
+2025-07-26 16:45:04.221 | INFO     | __main__:prepare_datasets:257 - 请先运行: python training/huanhuan_data_prepare.py
+2025-07-26 16:45:04.221 | ERROR    | __main__:main:418 - 训练过程出错: 训练数据文件不存在: ../data/processed/train.jsonl
+2025-07-26 16:47:49.499 | INFO     | __main__:__init__:146 - HuanHuanTrainer 初始化完成，配置文件: ./huanhuan_config_fast.yaml
+2025-07-26 16:47:49.508 | INFO     | __main__:load_config:165 - 配置文件加载成功: ./huanhuan_config_fast.yaml
+2025-07-26 16:47:49.509 | INFO     | __main__:setup_device:185 - 使用CPU设备
+2025-07-26 16:47:49.509 | INFO     | __main__:load_model_and_tokenizer:196 - 加载分词器: Qwen/Qwen2.5-0.5B
+2025-07-26 16:47:51.582 | INFO     | __main__:load_model_and_tokenizer:207 - 加载模型: Qwen/Qwen2.5-0.5B
+2025-07-26 16:47:54.412 | INFO     | __main__:load_model_and_tokenizer:217 - 模型已移动到设备: cpu
+2025-07-26 16:47:54.413 | INFO     | __main__:load_model_and_tokenizer:219 - 模型参数量: 494,032,768
+2025-07-26 16:47:54.413 | INFO     | __main__:setup_lora:230 - 配置LoRA参数
+2025-07-26 16:47:54.448 | INFO     | __main__:setup_lora:246 - 可训练参数: 86,016 (0.02%)
+2025-07-26 16:47:54.448 | INFO     | __main__:setup_lora:247 - 总参数量: 494,118,784
+2025-07-26 16:47:54.448 | INFO     | __main__:setup_training_arguments:311 - 使用CPU设备，配置2个数据加载器工作进程
+2025-07-26 16:47:54.459 | ERROR    | __main__:prepare_datasets:256 - 训练数据文件不存在: ../data/processed/train.jsonl
+2025-07-26 16:47:54.460 | INFO     | __main__:prepare_datasets:257 - 请先运行: python training/huanhuan_data_prepare.py
+2025-07-26 16:47:54.460 | ERROR    | __main__:main:418 - 训练过程出错: 训练数据文件不存在: ../data/processed/train.jsonl
+2025-07-26 16:49:06.655 | INFO     | __main__:__init__:146 - HuanHuanTrainer 初始化完成，配置文件: ./huanhuan_config_fast.yaml
+2025-07-26 16:49:06.668 | INFO     | __main__:load_config:165 - 配置文件加载成功: ./huanhuan_config_fast.yaml
+2025-07-26 16:49:06.668 | INFO     | __main__:setup_device:185 - 使用CPU设备
+2025-07-26 16:49:06.668 | INFO     | __main__:load_model_and_tokenizer:196 - 加载分词器: Qwen/Qwen2.5-0.5B
+2025-07-26 16:49:07.775 | INFO     | __main__:load_model_and_tokenizer:207 - 加载模型: Qwen/Qwen2.5-0.5B
+2025-07-26 16:49:09.669 | INFO     | __main__:load_model_and_tokenizer:217 - 模型已移动到设备: cpu
+2025-07-26 16:49:09.672 | INFO     | __main__:load_model_and_tokenizer:219 - 模型参数量: 494,032,768
+2025-07-26 16:49:09.672 | INFO     | __main__:setup_lora:230 - 配置LoRA参数
+2025-07-26 16:49:09.714 | INFO     | __main__:setup_lora:246 - 可训练参数: 86,016 (0.02%)
+2025-07-26 16:49:09.715 | INFO     | __main__:setup_lora:247 - 总参数量: 494,118,784
+2025-07-26 16:49:09.716 | INFO     | __main__:setup_training_arguments:311 - 使用CPU设备，配置2个数据加载器工作进程
+2025-07-26 16:49:09.725 | INFO     | __main__:prepare_datasets:260 - 加载训练数据: ../data/processed/train.jsonl
+2025-07-26 16:49:09.736 | INFO     | __main__:load_conversations:76 - 加载了 2983 条对话数据
+2025-07-26 16:49:09.744 | INFO     | __main__:prepare_datasets:280 - 训练集: 2387 样本
+2025-07-26 16:49:09.744 | INFO     | __main__:prepare_datasets:281 - 验证集: 298 样本
+2025-07-26 16:49:09.744 | INFO     | __main__:prepare_datasets:282 - 测试集: 298 样本
+2025-07-26 16:49:09.769 | INFO     | __main__:setup_training_arguments:374 - 训练器创建完成
+2025-07-26 16:49:09.769 | INFO     | __main__:train:382 - === 开始甄嬛角色模型训练 ===
+2025-07-26 16:49:09.770 | INFO     | __main__:train:386 - 🚀 开始模型训练...
+2025-07-26 16:59:22.562 | INFO     | __main__:__init__:146 - HuanHuanTrainer 初始化完成，配置文件: ./huanhuan_config_fast.yaml
+2025-07-26 16:59:22.562 | ERROR    | __main__:load_config:167 - 配置文件加载失败: 'utf-8' codec can't decode bytes in position 32-33: invalid continuation byte
+2025-07-26 16:59:22.563 | ERROR    | __main__:main:418 - 训练过程出错: 'utf-8' codec can't decode bytes in position 32-33: invalid continuation byte
+2025-07-26 17:00:28.041 | INFO     | __main__:__init__:146 - HuanHuanTrainer 初始化完成，配置文件: ./huanhuan_config_fast.yaml
+2025-07-26 17:00:28.056 | INFO     | __main__:load_config:165 - 配置文件加载成功: ./huanhuan_config_fast.yaml
+2025-07-26 17:00:28.057 | INFO     | __main__:setup_device:185 - 使用CPU设备
+2025-07-26 17:00:28.057 | INFO     | __main__:load_model_and_tokenizer:196 - 加载分词器: Qwen/Qwen2.5-0.5B
+2025-07-26 17:00:30.870 | INFO     | __main__:load_model_and_tokenizer:207 - 加载模型: Qwen/Qwen2.5-0.5B
+2025-07-26 17:00:33.317 | INFO     | __main__:load_model_and_tokenizer:217 - 模型已移动到设备: cpu
+2025-07-26 17:00:33.318 | INFO     | __main__:load_model_and_tokenizer:219 - 模型参数量: 494,032,768
+2025-07-26 17:00:33.319 | INFO     | __main__:setup_lora:230 - 配置LoRA参数
+2025-07-26 17:00:33.348 | INFO     | __main__:setup_lora:246 - 可训练参数: 86,016 (0.02%)
+2025-07-26 17:00:33.348 | INFO     | __main__:setup_lora:247 - 总参数量: 494,118,784
+2025-07-26 17:00:33.348 | INFO     | __main__:setup_training_arguments:311 - 使用CPU设备，配置2个数据加载器工作进程
+2025-07-26 17:00:33.359 | INFO     | __main__:prepare_datasets:260 - 加载训练数据: ../data/processed/train.jsonl
+2025-07-26 17:00:33.373 | INFO     | __main__:load_conversations:76 - 加载了 2983 条对话数据
+2025-07-26 17:00:33.375 | INFO     | __main__:prepare_datasets:280 - 训练集: 2387 样本
+2025-07-26 17:00:33.375 | INFO     | __main__:prepare_datasets:281 - 验证集: 298 样本
+2025-07-26 17:00:33.375 | INFO     | __main__:prepare_datasets:282 - 测试集: 298 样本
+2025-07-26 17:00:33.401 | INFO     | __main__:setup_training_arguments:374 - 训练器创建完成
+2025-07-26 17:00:33.401 | INFO     | __main__:train:382 - === 开始甄嬛角色模型训练 ===
+2025-07-26 17:00:33.401 | INFO     | __main__:train:386 - 🚀 开始模型训练...
+2025-07-26 17:18:26.449 | INFO     | __main__:__init__:146 - HuanHuanTrainer 初始化完成，配置文件: ./huanhuan_config_fast.yaml
+2025-07-26 17:18:26.464 | INFO     | __main__:load_config:165 - 配置文件加载成功: ./huanhuan_config_fast.yaml
+2025-07-26 17:18:26.465 | INFO     | __main__:setup_device:185 - 使用CPU设备
+2025-07-26 17:18:26.465 | INFO     | __main__:load_model_and_tokenizer:196 - 加载分词器: Qwen/Qwen2.5-0.5B
+2025-07-26 17:18:28.142 | INFO     | __main__:load_model_and_tokenizer:207 - 加载模型: Qwen/Qwen2.5-0.5B
+2025-07-26 17:18:33.760 | INFO     | __main__:load_model_and_tokenizer:217 - 模型已移动到设备: cpu
+2025-07-26 17:18:33.762 | INFO     | __main__:load_model_and_tokenizer:219 - 模型参数量: 494,032,768
+2025-07-26 17:18:33.762 | INFO     | __main__:setup_lora:230 - 配置LoRA参数
+2025-07-26 17:18:33.813 | INFO     | __main__:setup_lora:246 - 可训练参数: 86,016 (0.02%)
+2025-07-26 17:18:33.813 | INFO     | __main__:setup_lora:247 - 总参数量: 494,118,784
+2025-07-26 17:18:33.814 | INFO     | __main__:setup_training_arguments:311 - 使用CPU设备，配置2个数据加载器工作进程
+2025-07-26 17:18:33.833 | INFO     | __main__:prepare_datasets:260 - 加载训练数据: ../data/processed/train.jsonl
+2025-07-26 17:18:33.855 | INFO     | __main__:load_conversations:76 - 加载了 2983 条对话数据
+2025-07-26 17:18:33.859 | INFO     | __main__:prepare_datasets:280 - 训练集: 2387 样本
+2025-07-26 17:18:33.860 | INFO     | __main__:prepare_datasets:281 - 验证集: 298 样本
+2025-07-26 17:18:33.860 | INFO     | __main__:prepare_datasets:282 - 测试集: 298 样本
+2025-07-26 17:18:33.912 | INFO     | __main__:setup_training_arguments:374 - 训练器创建完成
+2025-07-26 17:18:33.912 | INFO     | __main__:train:382 - === 开始甄嬛角色模型训练 ===
+2025-07-26 17:18:33.913 | INFO     | __main__:train:386 - 🚀 开始模型训练...
+2025-07-26 17:20:04.441 | INFO     | __main__:__init__:146 - HuanHuanTrainer 初始化完成，配置文件: ./huanhuan_config_fast.yaml
+2025-07-26 17:20:04.450 | INFO     | __main__:load_config:165 - 配置文件加载成功: ./huanhuan_config_fast.yaml
+2025-07-26 17:20:04.450 | INFO     | __main__:setup_device:185 - 使用CPU设备
+2025-07-26 17:20:04.450 | INFO     | __main__:load_model_and_tokenizer:196 - 加载分词器: Qwen/Qwen2.5-0.5B
+2025-07-26 17:21:06.705 | ERROR    | __main__:main:418 - 训练过程出错: (MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /api/models/Qwen/Qwen2.5-0.5B/tree/main/additional_chat_templates?recursive=False&expand=False (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001753DDD8A40>, 'Connection to huggingface.co timed out. (connect timeout=None)'))"), '(Request ID: b0822bb9-8db4-4523-b92d-296adbe2a4d8)')
+2025-07-26 17:21:22.558 | INFO     | __main__:__init__:146 - HuanHuanTrainer 初始化完成，配置文件: ./huanhuan_config_fast.yaml
+2025-07-26 17:21:22.569 | INFO     | __main__:load_config:165 - 配置文件加载成功: ./huanhuan_config_fast.yaml
+2025-07-26 17:21:22.569 | INFO     | __main__:setup_device:185 - 使用CPU设备
+2025-07-26 17:21:22.569 | INFO     | __main__:load_model_and_tokenizer:196 - 加载分词器: Qwen/Qwen2.5-0.5B
+2025-07-26 17:21:25.137 | INFO     | __main__:load_model_and_tokenizer:207 - 加载模型: Qwen/Qwen2.5-0.5B
+2025-07-26 17:21:27.898 | INFO     | __main__:load_model_and_tokenizer:217 - 模型已移动到设备: cpu
+2025-07-26 17:21:27.900 | INFO     | __main__:load_model_and_tokenizer:219 - 模型参数量: 494,032,768
+2025-07-26 17:21:27.901 | INFO     | __main__:setup_lora:230 - 配置LoRA参数
+2025-07-26 17:21:27.950 | INFO     | __main__:setup_lora:246 - 可训练参数: 86,016 (0.02%)
+2025-07-26 17:21:27.951 | INFO     | __main__:setup_lora:247 - 总参数量: 494,118,784
+2025-07-26 17:21:27.957 | INFO     | __main__:setup_training_arguments:311 - 使用CPU设备，配置2个数据加载器工作进程
+2025-07-26 17:21:27.973 | INFO     | __main__:prepare_datasets:260 - 加载训练数据: ../data/processed/train.jsonl
+2025-07-26 17:21:27.976 | INFO     | __main__:load_conversations:76 - 加载了 40 条对话数据
+2025-07-26 17:21:27.977 | INFO     | __main__:prepare_datasets:280 - 训练集: 32 样本
+2025-07-26 17:21:27.977 | INFO     | __main__:prepare_datasets:281 - 验证集: 4 样本
+2025-07-26 17:21:27.978 | INFO     | __main__:prepare_datasets:282 - 测试集: 4 样本
+2025-07-26 17:21:28.008 | INFO     | __main__:setup_training_arguments:374 - 训练器创建完成
+2025-07-26 17:21:28.008 | INFO     | __main__:train:382 - === 开始甄嬛角色模型训练 ===
+2025-07-26 17:21:28.008 | INFO     | __main__:train:386 - 🚀 开始模型训练...
+2025-07-26 17:30:35.629 | INFO     | __main__:train:390 - 💾 保存最终模型...
+2025-07-26 17:30:37.399 | INFO     | __main__:train:394 - === 训练完成 ===
+2025-07-26 17:30:37.399 | INFO     | __main__:train:395 - 📁 模型保存在: ../training/models/huanhuan_fast
+2025-07-26 17:30:37.400 | INFO     | __main__:main:414 - 🎉 甄嬛角色模型训练完成！
+2025-07-26 17:30:37.400 | INFO     | __main__:main:415 - 📁 接下来可以运行部署脚本: python deployment/huanhuan_deploy.py

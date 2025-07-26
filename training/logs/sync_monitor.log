@@ -1,0 +1,44 @@
+2025-07-26 16:06:12 | INFO     | __main__:__init__:66 - 统一训练监控器初始化完成，监控间隔: 5秒
+2025-07-26 16:06:12 | INFO     | __main__:start_monitoring:319 - 🚀 开始同步训练监控...
+2025-07-26 16:06:12 | INFO     | __main__:start_monitoring:320 - 💡 提示: 按 Ctrl+C 停止监控
+2025-07-26 16:06:15 | INFO     | __main__:start_monitoring:325 - ✅ 找到 2 个训练进程
+2025-07-26 16:12:08 | INFO     | __main__:_signal_handler:307 - 
+🛑 接收到停止信号 (2)，正在停止监控...
+2025-07-26 16:12:08 | INFO     | __main__:stop_monitoring:397 - 🛑 正在停止监控...
+2025-07-26 16:12:08 | INFO     | __main__:stop_monitoring:403 - 📊 生成监控报告...
+2025-07-26 16:12:08 | INFO     | __main__:generate_report:467 - 监控报告已保存到: C:\Users\adminx\OneDrive\桌面\Datawhale夏令营\training\logs\training_resource_report.json
+2025-07-26 16:12:08 | INFO     | __main__:stop_monitoring:406 - ✅ 监控报告生成完成
+2025-07-26 16:12:08 | INFO     | __main__:_display_summary:474 - 📈 监控摘要:
+2025-07-26 16:12:08 | INFO     | __main__:_display_summary:475 -    - 监控时长: 2.8 分钟
+2025-07-26 16:12:08 | INFO     | __main__:_display_summary:476 -    - 平均CPU使用率: 13.7%
+2025-07-26 16:12:08 | INFO     | __main__:_display_summary:477 -    - 峰值CPU使用率: 31.1%
+2025-07-26 16:12:08 | INFO     | __main__:_display_summary:478 -    - 平均内存使用率: 74.2%
+2025-07-26 16:12:08 | INFO     | __main__:_display_summary:479 -    - 峰值内存使用率: 81.3%
+2025-07-26 16:12:08 | INFO     | __main__:_display_summary:481 -    - GPU可用: 是
+2025-07-26 16:12:08 | INFO     | __main__:_display_summary:483 -    - 平均GPU利用率: 0.0%
+2025-07-26 16:12:08 | INFO     | __main__:_display_summary:484 -    - 峰值GPU利用率: 0.0%
+2025-07-26 16:12:08 | INFO     | __main__:stop_monitoring:409 - ✅ 监控已停止
+2025-07-26 16:24:15 | INFO     | __main__:__init__:66 - 统一训练监控器初始化完成，监控间隔: 5秒
+2025-07-26 16:24:15 | INFO     | __main__:start_monitoring:319 - 🚀 开始同步训练监控...
+2025-07-26 16:24:15 | INFO     | __main__:start_monitoring:320 - 💡 提示: 按 Ctrl+C 停止监控
+2025-07-26 16:24:21 | INFO     | __main__:start_monitoring:325 - ✅ 找到 3 个训练进程
+2025-07-26 16:47:50 | INFO     | __main__:_signal_handler:307 - 
+🛑 接收到停止信号 (2)，正在停止监控...
+2025-07-26 16:47:50 | INFO     | __main__:stop_monitoring:397 - 🛑 正在停止监控...
+2025-07-26 16:47:50 | INFO     | __main__:stop_monitoring:403 - 📊 生成监控报告...
+2025-07-26 16:47:50 | INFO     | __main__:generate_report:467 - 监控报告已保存到: C:\Users\adminx\OneDrive\桌面\Datawhale夏令营\training\logs\training_resource_report.json
+2025-07-26 16:47:50 | INFO     | __main__:stop_monitoring:406 - ✅ 监控报告生成完成
+2025-07-26 16:47:50 | INFO     | __main__:_display_summary:474 - 📈 监控摘要:
+2025-07-26 16:47:50 | INFO     | __main__:_display_summary:475 -    - 监控时长: 12.7 分钟
+2025-07-26 16:47:50 | INFO     | __main__:_display_summary:476 -    - 平均CPU使用率: 16.0%
+2025-07-26 16:47:50 | INFO     | __main__:_display_summary:477 -    - 峰值CPU使用率: 55.9%
+2025-07-26 16:47:50 | INFO     | __main__:_display_summary:478 -    - 平均内存使用率: 71.6%
+2025-07-26 16:47:50 | INFO     | __main__:_display_summary:479 -    - 峰值内存使用率: 79.5%
+2025-07-26 16:47:50 | INFO     | __main__:_display_summary:481 -    - GPU可用: 是
+2025-07-26 16:47:50 | INFO     | __main__:_display_summary:483 -    - 平均GPU利用率: 0.0%
+2025-07-26 16:47:50 | INFO     | __main__:_display_summary:484 -    - 峰值GPU利用率: 0.0%
+2025-07-26 16:47:50 | INFO     | __main__:stop_monitoring:409 - ✅ 监控已停止
+2025-07-26 16:49:37 | INFO     | __main__:__init__:66 - 统一训练监控器初始化完成，监控间隔: 5秒
+2025-07-26 16:49:37 | INFO     | __main__:start_monitoring:319 - 🚀 开始同步训练监控...
+2025-07-26 16:49:37 | INFO     | __main__:start_monitoring:320 - 💡 提示: 按 Ctrl+C 停止监控
+2025-07-26 16:49:43 | INFO     | __main__:start_monitoring:325 - ✅ 找到 4 个训练进程

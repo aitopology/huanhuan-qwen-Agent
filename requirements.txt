@@ -1,0 +1,26 @@
+# 鏍稿績鏈哄櫒瀛︿範渚濊禆 - training妯″潡
+torch>=2.0.0,<3.0.0
+transformers>=4.30.0,<5.0.0
+peft>=0.4.0,<0.15.0
+tokenizers>=0.13.0,<1.0.0
+safetensors>=0.3.0,<1.0.0
+
+# 鏁版嵁澶勭悊 - dataScripts妯″潡
+requests>=2.25.0,<3.0.0
+tqdm>=4.60.0,<5.0.0
+loguru>=0.6.0,<1.0.0
+
+# 閰嶇疆鏂囦欢澶勭悊 - training妯″潡
+PyYAML>=6.0,<7.0
+
+# Web搴旂敤 - application妯″潡
+streamlit>=1.20.0,<2.0.0
+
+# MCP鏈嶅姟鍣  - mcp_server妯″潡
+mcp>=1.0.0
+
+# llama.cpp杞崲宸ュ叿 - convert_lora_to_gguf.py
+gguf>=0.1.0
+
+# 绯荤粺鐩戞帶 - training妯″潡
+psutil>=5.8.0,<8.0.0
